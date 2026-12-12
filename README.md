@@ -2,14 +2,12 @@
 
 A full-stack clone of the **Fireflies.ai** post-meeting workspace. You can browse a meeting library, open an interactive transcript that stays in sync with a media player, read AI summaries, outlines and action items, search across every meeting, and create, edit and delete meetings by uploading or pasting transcripts.
 
-## Live demo & repository
+## Live Deployment
 
-| | Link |
-|---|---|
-| Live demo (frontend) | `https://<your-app>.vercel.app` *(add after deploying, see section 6)* |
-| Backend API | `https://<your-render-service>.onrender.com/docs` |
-| GitHub repository | `https://github.com/<your-username>/FirefliesClone` *(public)* |
-
+- **Live Application:** https://fireflies-clone-sage-zeta.vercel.app
+- **Backend API:** https://fireflies-clone-api-qmnl.onrender.com
+- **API Documentation:** https://fireflies-clone-api-qmnl.onrender.com/docs
+- **GitHub Repository:** https://github.com/guptanamya/FirefliesClone
 ### Tech stack
 
 | Layer    | Tech |
