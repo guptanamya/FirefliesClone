@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.500 --> 00:00:05.000
+<v Lena Park>Let's look at the new dashboard layout before we hand it to engineering.
+
+00:00:05.800 --> 00:00:11.000
+<v Marco Silva>The main change is moving the search bar to the top and grouping meetings by day.
+
+00:00:11.800 --> 00:00:17.500
+<v Lena Park>I like it. We need to make sure the empty state explains how to upload a transcript.
+
+00:00:18.000 --> 00:00:23.000
+<v Marco Silva>I'll add an illustration and a short description to the empty state this week.
+
+00:00:23.800 --> 00:00:29.000
+<v Lena Park>Also, dark mode contrast on the tag chips is too low. Can you bump it?
+
+00:00:29.500 --> 00:00:34.000
+<v Marco Silva>Yes, I will fix the tag contrast and share updated mockups on Thursday.

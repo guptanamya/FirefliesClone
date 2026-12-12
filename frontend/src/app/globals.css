@@ -1,0 +1,295 @@
+@import "tailwindcss";
+
+/* Class-based dark mode: <html class="dark"> (persisted as "ff-theme") */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------------------------------------------ tokens */
+:root {
+  --bg: #f7f8fc;
+  --surface: #ffffff;
+  --surface-2: #f4f3fa;
+  --surface-3: #eeecf7;
+  --border: #eae8f4;
+  --border-strong: #dcd8ec;
+  --text: #17142b;
+  --muted: #6c6889;
+  --brand: #7c3aed;
+  --brand-600: #6d28d9;
+  --brand-50: #f3eefe;
+  --brand-100: #e9ddfd;
+  --magenta: #ec4899;
+  --ring: rgba(124, 58, 237, 0.28);
+
+  /* the navigation rail is dark in both themes */
+  --rail: #121024;
+  --rail-2: #181530;
+  --rail-3: #221d40;
+  --rail-line: rgba(255, 255, 255, 0.07);
+  --rail-text: #b9b4d6;
+  --rail-text-strong: #ffffff;
+
+  --shadow-card: 0 1px 2px rgba(23, 20, 43, 0.04), 0 1px 1px rgba(23, 20, 43, 0.02);
+  --shadow-pop: 0 12px 32px -8px rgba(23, 20, 43, 0.18), 0 4px 10px -4px rgba(23, 20, 43, 0.08);
+}
+
+.dark {
+  --bg: #0b0a14;
+  --surface: #141222;
+  --surface-2: #1b182d;
+  --surface-3: #231f39;
+  --border: #262240;
+  --border-strong: #332d54;
+  --text: #eeecf8;
+  --muted: #9d98bb;
+  --brand: #a26bfa;
+  --brand-600: #9257f7;
+  --brand-50: #221a3d;
+  --brand-100: #2e2252;
+  --ring: rgba(162, 107, 250, 0.4);
+
+  --rail: #08070f;
+  --rail-2: #100e1c;
+  --rail-3: #1b1730;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-pop: 0 16px 40px -10px rgba(0, 0, 0, 0.6), 0 4px 12px -4px rgba(0, 0, 0, 0.4);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-600: var(--brand-600);
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-magenta: var(--magenta);
+  --color-rail: var(--rail);
+  --color-rail-2: var(--rail-2);
+  --color-rail-3: var(--rail-3);
+  --color-rail-line: var(--rail-line);
+  --color-rail-text: var(--rail-text);
+  --shadow-card: var(--shadow-card);
+  --shadow-pop: var(--shadow-pop);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ------------------------------------------------------------------ base */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: var(--brand-100);
+}
+
+mark {
+  background: #fde68a;
+  color: inherit;
+  border-radius: 3px;
+  padding: 0 2px;
+  transition: background-color 150ms;
+}
+mark.active {
+  background: #f59e0b;
+  color: #111;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.35);
+}
+.dark mark {
+  background: rgba(250, 204, 21, 0.3);
+}
+.dark mark.active {
+  background: #f59e0b;
+}
+
+/* ------------------------------------------------------------------ brand */
+.brand-gradient {
+  background: linear-gradient(120deg, #7c3aed 0%, #a855f7 55%, #ec4899 100%);
+}
+.brand-gradient-text {
+  background: linear-gradient(120deg, #7c3aed 0%, #a855f7 55%, #ec4899 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.dark .brand-gradient-text {
+  background-image: linear-gradient(120deg, #a78bfa 0%, #c084fc 55%, #f472b6 100%);
+}
+.glow-brand {
+  box-shadow:
+    0 6px 20px -6px rgba(124, 58, 237, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+.glow-brand:hover {
+  box-shadow:
+    0 8px 28px -6px rgba(168, 85, 247, 0.75),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+/* subtle dotted canvas used behind hero areas */
+.dot-grid {
+  background-image: radial-gradient(circle at 1px 1px, var(--border-strong) 1px, transparent 0);
+  background-size: 18px 18px;
+}
+
+/* ------------------------------------------------------------------ utilities */
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 8px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.glass {
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+}
+
+/* shimmer skeleton */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface-3);
+  border-radius: 8px;
+}
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--surface) 70%, transparent), transparent);
+  animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* 3-bar equalizer on the playing transcript line */
+.eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 12px;
+}
+.eq span {
+  width: 3px;
+  border-radius: 2px;
+  background: currentColor;
+  animation: eq 0.9s ease-in-out infinite;
+  transform-origin: bottom;
+}
+.eq span:nth-child(2) {
+  animation-delay: -0.3s;
+}
+.eq span:nth-child(3) {
+  animation-delay: -0.6s;
+}
+.eq.paused span {
+  animation-play-state: paused;
+}
+@keyframes eq {
+  0%,
+  100% {
+    height: 30%;
+  }
+  50% {
+    height: 100%;
+  }
+}
+
+/* waveform bars in the player pulse while playing */
+.wave-bar {
+  transform-origin: center;
+  transition: background-color 120ms;
+}
+.wave-playing .wave-bar.played {
+  animation: wave 1.2s ease-in-out infinite;
+}
+@keyframes wave {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.72);
+  }
+}
+
+@keyframes pulse-dot {
+  0% {
+    box-shadow: 0 0 0 0 rgba(236, 72, 153, 0.55);
+  }
+  100% {
+    box-shadow: 0 0 0 8px rgba(236, 72, 153, 0);
+  }
+}
+.pulse-dot {
+  animation: pulse-dot 1.4s ease-out infinite;
+}
+
+@keyframes spark {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(0.82);
+  }
+}
+.spark {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: spark 2.4s ease-in-out infinite;
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.animate-spin-slow {
+  animation: spin-slow 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

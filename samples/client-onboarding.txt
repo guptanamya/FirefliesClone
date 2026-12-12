@@ -1,0 +1,10 @@
+[00:00] Rachel Kim: Hi everyone, thanks for joining the onboarding kickoff for Brightline Health.
+[00:07] Omar Haddad: Happy to be here. Our main goal is to get the support team using the platform within two weeks.
+[00:15] Rachel Kim: Great. I'll send over the admin setup guide today so your IT team can configure single sign-on.
+[00:24] Omar Haddad: Perfect. We also need to import about three hundred historical call transcripts.
+[00:32] Tom Becker: We can handle that. I will set up a bulk import script and share it by Wednesday.
+[00:41] Omar Haddad: What about training? Our managers want a live session.
+[00:47] Rachel Kim: Let's schedule a training session for next Tuesday. I'll send calendar invites to all managers.
+[00:56] Tom Becker: We should also agree on success metrics. Adoption rate and time saved per agent would be a good start.
+[01:05] Omar Haddad: Agreed. I need to confirm the final list of users with HR before Friday.
+[01:12] Rachel Kim: Sounds like a plan. Thanks everyone, talk soon.

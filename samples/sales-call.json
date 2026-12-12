@@ -1,0 +1,11 @@
+{
+  "segments": [
+    { "speaker": "Ana Lopez", "start": 0.0, "end": 6.2, "text": "Thanks for taking the call, Victor. I'd love to hear how your team handles meeting notes today." },
+    { "speaker": "Victor Chen", "start": 7.0, "end": 14.5, "text": "Right now everyone writes their own notes, and nothing is searchable. We lose a lot of context between calls." },
+    { "speaker": "Ana Lopez", "start": 15.1, "end": 22.0, "text": "That's exactly what global search solves. You can find any moment from any meeting in seconds." },
+    { "speaker": "Victor Chen", "start": 22.8, "end": 28.4, "text": "Interesting. How does pricing work for a team of fifty?" },
+    { "speaker": "Ana Lopez", "start": 29.0, "end": 36.5, "text": "I will send you a pricing proposal for fifty seats by Monday, including an annual discount." },
+    { "speaker": "Victor Chen", "start": 37.2, "end": 43.0, "text": "Great. We need to run a security review first, so please include your compliance documents." },
+    { "speaker": "Ana Lopez", "start": 43.5, "end": 48.0, "text": "Absolutely, I'll attach the security package to the proposal." }
+  ]
+}
