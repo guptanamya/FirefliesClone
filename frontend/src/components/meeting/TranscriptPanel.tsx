@@ -270,7 +270,7 @@ export function TranscriptPanel({ segments, activeIndex, playing, onSeek, onCrea
                 </div>
                 <p
                   onClick={() => onSeek(seg)}
-                  className={cn("mt-1 cursor-pointer text-[14px] leading-relaxed transition-colors", isActive ? "text-ink" : "text-ink/80")}
+                  className={cn("selectable-content mt-1 cursor-pointer text-[14px] leading-relaxed transition-colors", isActive ? "text-ink" : "text-ink/80")}
                 >
                   <Highlight text={seg.text} query={query} activeIndex={current && current[0] === i ? current[1] : -1} />
                 </p>

@@ -161,12 +161,14 @@ export function SummaryTab({ meeting, onSummaryChange, onRegenerated, onSeek }: 
               {summary ? (
                 <>
                   <Block icon={AlignLeft} title="Overview">
-                    <p className="text-[14px] leading-relaxed text-ink/85">{summary.overview || "No overview yet."}</p>
+                    <p className="selectable-content text-[14px] leading-relaxed text-ink/85">{summary.overview || "No overview yet."}</p>
                   </Block>
                   {summary.notes && (
-                    <Block icon={ListChecks} title="Key bullet notes">
-                      <MarkdownLite source={summary.notes} />
-                    </Block>
+                   <Block icon={ListChecks} title="Key bullet notes">
+  <div className="selectable-content">
+    <MarkdownLite source={summary.notes} />
+  </div>
+</Block>
                   )}
                 </>
               ) : (

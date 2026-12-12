@@ -293,3 +293,24 @@ mark.active {
     scroll-behavior: auto !important;
   }
 }
+/* Prevent accidental selection across the application UI */
+body {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Keep form controls usable and selectable */
+input,
+textarea,
+select,
+[contenteditable="true"] {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+/* Keep meeting content selectable */
+.selectable-content,
+.selectable-content * {
+  -webkit-user-select: text;
+  user-select: text;
+}

@@ -169,7 +169,7 @@ export function ActionItemsTab({ meetingId, items, participants, onChange, onSee
                         setEditText(item.text);
                       }}
                       title="Double-click to edit"
-                      className="relative cursor-text text-[13.5px] leading-snug"
+                      className="selectable-content relative cursor-text text-[13.5px] leading-snug"
                     >
                       <span className={cn("transition-colors duration-300", item.is_completed ? "text-muted" : "text-ink")}>
                         {item.text}
